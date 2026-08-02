@@ -1,0 +1,20 @@
+Tool of the Day
+Capsule Hub
+
+Chrome Extension
+
+Capsule Hub helps organize prompts, workflows, reusable instructions, and AI context in one place, making it easier to manage advanced Claude workflows.
+
+How to set up Capsule Hub
+1
+Open the Chrome Web Store link.
+2
+Click 'Add to Chrome'.
+3
+Pin the extension to your browser toolbar.
+4
+Open Claude.ai.
+5
+Explore prompt storage and organization features.
+6
+Create your first reusable prompt capsule.
